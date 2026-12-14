@@ -6,6 +6,8 @@ Market research on whether people in Nagpur and smaller Vidarbha towns (Gondia, 
 
 ![Purchase intent by group](06_analysis/outputs/charts/02_intent_by_group.png)
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## How it works
 
 ```mermaid
