@@ -74,7 +74,7 @@ Average agreement (1 = strongly disagree, 5 = strongly agree) with each attitude
 - **Budget Commuters** are drawn by low running cost but worry about resale: an EMI offer and a buy-back or resale guarantee speak to them.
 - **Infrastructure Skeptics** worry about battery safety and resale, trust established brands, and see no charging or service nearby: they need proof (safety certification, local service) before they consider an EV.
 
-**Drivers of intent** (Spearman ρ with E1, all p < 0.001): battery-safety worry is the strongest negative link (ρ = −0.54), then excitement about new technology (+0.48) and believing the range is enough (+0.46); resale worry (−0.36) and preferring a trusted brand (−0.27) also pull intent down.
+**Drivers of intent** (Spearman ρ with E1, all p < 0.001): battery-safety worry is the strongest negative link (ρ = −0.53), then excitement about new technology (+0.48) and believing the range is enough (+0.46); resale worry (−0.36) and preferring a trusted brand (−0.27) also pull intent down.
 
 ## Quality control
 
